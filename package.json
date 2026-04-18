@@ -1,0 +1,9 @@
+{
+  "name": "ccl33portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website",
+  "main": "app.js",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
